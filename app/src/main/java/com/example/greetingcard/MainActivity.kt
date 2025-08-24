@@ -1,5 +1,4 @@
 package com.example.greetingcard
-
 import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
@@ -24,9 +23,6 @@ import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.example.greetingcard.ui.theme.HappyBirthdayTheme
-
-
-
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -45,7 +41,6 @@ class MainActivity : ComponentActivity() {
         }
     }
 }
-
 @Composable
 fun GreetingText(message: String, from: String, modifier: Modifier = Modifier) {
     Column(
@@ -67,7 +62,6 @@ fun GreetingText(message: String, from: String, modifier: Modifier = Modifier) {
         )
     }
 }
-
 @Composable
 fun GreetingImage(message: String, from: String, modifier: Modifier = Modifier) {
     val image = painterResource(R.drawable.androidparty)
@@ -87,11 +81,8 @@ fun GreetingImage(message: String, from: String, modifier: Modifier = Modifier) 
                 .fillMaxSize()
                 .padding(8.dp)
         )
-
     }
 }
-
-
 @Preview(showBackground = true)
 @Composable
 fun BirthdayCardPreview() {
